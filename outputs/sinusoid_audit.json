@@ -1,0 +1,58 @@
+{
+  "protocol": {
+    "seeds": 100,
+    "T": 3000,
+    "burnin": 300,
+    "period": 200,
+    "magnitude": 10,
+    "offset": 2,
+    "noise_sd": 0.3
+  },
+  "UP_algorithm1": {
+    "coverage": 0.9351851851851855,
+    "mean_set_size": 20.558207087481133,
+    "radius_latent_correlation": 0.9373986796008198,
+    "high_minus_low_radius": 17.779760717220277
+  },
+  "PControl_grid": {
+    "0.1": {
+      "coverage": 0.9305740740740741,
+      "mean_set_size": 32.73588074074224,
+      "radius_latent_correlation": 0.10852241379859003,
+      "high_minus_low_radius": 0.3385192307692087
+    },
+    "0.25": {
+      "coverage": 0.9518185185185187,
+      "mean_set_size": 32.73510925926127,
+      "radius_latent_correlation": 0.2589146362262877,
+      "high_minus_low_radius": 0.48783284023668133
+    },
+    "0.5": {
+      "coverage": 0.9518592592592596,
+      "mean_set_size": 31.243607407408618,
+      "radius_latent_correlation": 0.4151423921830928,
+      "high_minus_low_radius": 1.5191420118342722
+    },
+    "1.0": {
+      "coverage": 0.9518518518518521,
+      "mean_set_size": 28.40083703703501,
+      "radius_latent_correlation": 0.5969283626203626,
+      "high_minus_low_radius": 3.785650887573967
+    },
+    "2.0": {
+      "coverage": 0.9511037037037039,
+      "mean_set_size": 24.19491851851829,
+      "radius_latent_correlation": 0.804510778256292,
+      "high_minus_low_radius": 8.22911242603551
+    }
+  },
+  "best_coverage_eligible_PControl": {
+    "lr": "2.0",
+    "coverage": 0.9511037037037039,
+    "mean_set_size": 24.19491851851829,
+    "radius_latent_correlation": 0.804510778256292,
+    "high_minus_low_radius": 8.22911242603551
+  },
+  "up_tracks_volatility": true,
+  "up_matches_or_beats_best_tuned_pcontrol_size": true
+}

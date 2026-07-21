@@ -1,0 +1,10 @@
+{
+  "paper": "EKmiOtjZjI",
+  "tests_passed": true,
+  "publication_gate_passed": true,
+  "substantive_claims": 6,
+  "outcomes": {
+    "verified": ["C1", "C4", "C5", "C6"],
+    "falsified": ["C2", "C3"]
+  }
+}

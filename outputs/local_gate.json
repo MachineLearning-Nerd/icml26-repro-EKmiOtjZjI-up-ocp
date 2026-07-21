@@ -1,0 +1,32 @@
+{
+  "paper": "EKmiOtjZjI",
+  "claims": {
+    "C1": {
+      "outcome": "verified",
+      "evidence": "literal parameter-free Algorithm-1 update is executable without a learning-rate parameter"
+    },
+    "C2": {
+      "outcome": "falsified",
+      "evidence": "Theorem 4.3 finite-bound counterexample: max normalized regret 11.123781"
+    },
+    "C3": {
+      "outcome": "falsified",
+      "evidence": "Theorem 4.4 bounded-score counterexample: max normalized miscoverage 8.647316"
+    },
+    "C4": {
+      "outcome": "verified",
+      "evidence": "literal Algorithm-1 AXP: coverage 0.930822, size 14.637141, streak 4"
+    },
+    "C5": {
+      "outcome": "verified",
+      "evidence": "UP strictly Pareto-dominates KT in 50/50 shared-alpha AXP cells"
+    },
+    "C6": {
+      "outcome": "verified",
+      "evidence": "100 full sinusoid streams: correlation 0.937399; UP set size 20.558207 <= tuned P-control 24.194919"
+    }
+  },
+  "substantive_claims": 6,
+  "tests_passed": false,
+  "publication_gate_passed": false
+}

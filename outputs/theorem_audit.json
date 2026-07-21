@@ -1,0 +1,5024 @@
+{
+  "protocol": {
+    "sequences": 500,
+    "horizon": 3000,
+    "score_envelope": "D (q=0), measured per sequence",
+    "comparators": [
+      -20,
+      -10,
+      -5,
+      -1,
+      0,
+      1,
+      5,
+      10,
+      20
+    ]
+  },
+  "max_regret_ratio": 11.123780925960558,
+  "max_coverage_ratio": 8.64731632392818,
+  "theorem_4_3_all_cells_pass": false,
+  "theorem_4_4_all_cells_pass": false,
+  "rows": [
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027229880644903882,
+      "coverage_ratio": 0.6732799740260501,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 0
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.02722490727401463,
+      "coverage_ratio": 0.6734029669526901,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 1
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027228975675873547,
+      "coverage_ratio": 0.6733023508327465,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 2
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027221145049588412,
+      "coverage_ratio": 0.6734960377286014,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 3
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722402065731379,
+      "coverage_ratio": 0.6734248979644395,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 4
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027230870716297057,
+      "coverage_ratio": 0.6732554946309979,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 5
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.02721949373929243,
+      "coverage_ratio": 0.6735368963482383,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 6
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027222189230069825,
+      "coverage_ratio": 0.6734702039717732,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 7
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027223791485307403,
+      "coverage_ratio": 0.6734305669079113,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 8
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02723020151273904,
+      "coverage_ratio": 0.6732720404127928,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 9
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027232019418498815,
+      "coverage_ratio": 0.6732270953390781,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 10
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722594690858371,
+      "coverage_ratio": 0.6733772527688745,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 11
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027220499967606133,
+      "coverage_ratio": 0.6735119984993291,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 12
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027218174361701583,
+      "coverage_ratio": 0.6735695454699553,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 13
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333323,
+      "coverage_bound": 0.027217302571421895,
+      "coverage_ratio": 0.6735911203993918,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 14
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.0272284631290054,
+      "coverage_ratio": 0.6733150250336222,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 15
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333323,
+      "coverage_bound": 0.02721866873599133,
+      "coverage_ratio": 0.6735573113864713,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 16
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02723040183729534,
+      "coverage_ratio": 0.6732670873855268,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 17
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027227422474941664,
+      "coverage_ratio": 0.6733407596773484,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 18
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027222528406267647,
+      "coverage_ratio": 0.6734618129413839,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 19
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722473733314829,
+      "coverage_ratio": 0.6734071704343327,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 20
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027215329167269365,
+      "coverage_ratio": 0.6736399630022477,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 21
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722302750253627,
+      "coverage_ratio": 0.6734494659576449,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 22
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027222541807205194,
+      "coverage_ratio": 0.6734614814139401,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 23
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027215339526017752,
+      "coverage_ratio": 0.6736397066002698,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 24
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722699001078864,
+      "coverage_ratio": 0.6733514547905877,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 25
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027221284766336857,
+      "coverage_ratio": 0.6734925809234841,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 26
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027230399572580874,
+      "coverage_ratio": 0.6732671433802141,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 27
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02721905168248616,
+      "coverage_ratio": 0.673547835067661,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 28
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027220484111854036,
+      "coverage_ratio": 0.6735123908156171,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 29
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027228930350879775,
+      "coverage_ratio": 0.6733034716048247,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 30
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027215505841309027,
+      "coverage_ratio": 0.6736355899549771,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 31
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.02722804059141194,
+      "coverage_ratio": 0.6733254738541813,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 32
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027224607303027722,
+      "coverage_ratio": 0.6734103867604522,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 33
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.02721463101542807,
+      "coverage_ratio": 0.6736572442573296,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 34
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027220720829556268,
+      "coverage_ratio": 0.673506533795644,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 35
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027227381978392716,
+      "coverage_ratio": 0.6733417611683126,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 36
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027224241365111774,
+      "coverage_ratio": 0.6734194384871909,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 37
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027230830268677723,
+      "coverage_ratio": 0.6732564946586022,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 38
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027225843456476988,
+      "coverage_ratio": 0.6733798114516029,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 39
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027213061875463764,
+      "coverage_ratio": 0.6736960881959151,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 40
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027220425089662853,
+      "coverage_ratio": 0.6735138511960836,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 41
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027233795884444446,
+      "coverage_ratio": 0.6731831806011687,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 42
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027219529101410747,
+      "coverage_ratio": 0.6735360213260685,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 43
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027221811521559378,
+      "coverage_ratio": 0.6734795485162156,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 44
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027232785027028812,
+      "coverage_ratio": 0.6732081685783262,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 45
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027216622275984703,
+      "coverage_ratio": 0.6736079572045288,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 46
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027228039375293826,
+      "coverage_ratio": 0.6733255039277131,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 47
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027243539431419224,
+      "coverage_ratio": 0.6729424192287585,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 48
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722089363251928,
+      "coverage_ratio": 0.6735022582591308,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 49
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027222332291510956,
+      "coverage_ratio": 0.6734666646858327,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 50
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.02721430338748724,
+      "coverage_ratio": 0.6736653542916972,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 51
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722741461494589,
+      "coverage_ratio": 0.6733409540570058,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 52
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027211354481536547,
+      "coverage_ratio": 0.6737383596899914,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 53
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027220582879887757,
+      "coverage_ratio": 0.6735099470217122,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 54
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722161571357905,
+      "coverage_ratio": 0.6734843929263189,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 55
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027222066054610625,
+      "coverage_ratio": 0.6734732513158456,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 56
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333323,
+      "coverage_bound": 0.027229567627329275,
+      "coverage_ratio": 0.673287713717968,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 57
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027228958141540086,
+      "coverage_ratio": 0.6733027844118749,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 58
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.02722733983412294,
+      "coverage_ratio": 0.6733428034110365,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 59
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722942524002489,
+      "coverage_ratio": 0.6732912344541493,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 60
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722629042436662,
+      "coverage_ratio": 0.673368756726609,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 61
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027223151035245804,
+      "coverage_ratio": 0.6734464099911568,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 62
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027218215596603555,
+      "coverage_ratio": 0.6735685250292848,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 63
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027231246692600512,
+      "coverage_ratio": 0.6732461991288486,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 64
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027225111537078114,
+      "coverage_ratio": 0.6733979145820947,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 65
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027219904134757122,
+      "coverage_ratio": 0.6735267414084489,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 66
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027226990641248998,
+      "coverage_ratio": 0.6733514391986553,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 67
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722293760013994,
+      "coverage_ratio": 0.6734516899909835,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 68
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333323,
+      "coverage_bound": 0.027220318600366118,
+      "coverage_ratio": 0.6735164860666523,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 69
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027224984061684526,
+      "coverage_ratio": 0.6734010676294577,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 70
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02723602147362241,
+      "coverage_ratio": 0.6731281714948282,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 71
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027220900388639398,
+      "coverage_ratio": 0.6735020910985267,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 72
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027222376441923102,
+      "coverage_ratio": 0.6734655724288481,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 73
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027232199538973226,
+      "coverage_ratio": 0.6732226424492693,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 74
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027235686894049184,
+      "coverage_ratio": 0.6731364406064986,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 75
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027216793221225454,
+      "coverage_ratio": 0.6736037263580261,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 76
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027217709992534925,
+      "coverage_ratio": 0.6735810374334087,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 77
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027221387071368286,
+      "coverage_ratio": 0.6734900497637207,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 78
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027218364711238924,
+      "coverage_ratio": 0.6735648349132152,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 79
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.02723077817578199,
+      "coverage_ratio": 0.6732577826085885,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 80
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027237526891291518,
+      "coverage_ratio": 0.6730909677117172,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 81
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02723013191789709,
+      "coverage_ratio": 0.6732737611632241,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 82
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027225067489565716,
+      "coverage_ratio": 0.6733990040744533,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 83
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027215940486500764,
+      "coverage_ratio": 0.6736248318306968,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 84
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027231169540404877,
+      "coverage_ratio": 0.6732481065908985,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 85
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027224715792899732,
+      "coverage_ratio": 0.6734077032354073,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 86
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02723323451941894,
+      "coverage_ratio": 0.6731970570833427,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 87
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027218802239408334,
+      "coverage_ratio": 0.6735540077068375,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 88
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027235741698316045,
+      "coverage_ratio": 0.6731350861088118,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 89
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027224491787612402,
+      "coverage_ratio": 0.6734132440876381,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 90
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02723242908034135,
+      "coverage_ratio": 0.6732169678748146,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 91
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.0272222381370988,
+      "coverage_ratio": 0.6734689940261906,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 92
+    },
+    {
+      "max_regret_ratio": 0.20333157612028835,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.0272414319113589,
+      "coverage_ratio": 0.6729944810899917,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 93
+    },
+    {
+      "max_regret_ratio": 0.20333157612028827,
+      "miscoverage": 0.018333333333333326,
+      "coverage_bound": 0.027218340729968492,
+      "coverage_ratio": 0.6735654283711566,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 94
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722147627092967,
+      "coverage_ratio": 0.6734878428658861,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 95
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027228221854599916,
+      "coverage_ratio": 0.6733209914049569,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 96
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.02722866197139047,
+      "coverage_ratio": 0.6733101080250075,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 97
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027225918950122482,
+      "coverage_ratio": 0.6733779442640577,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 98
+    },
+    {
+      "max_regret_ratio": 0.20333157612028832,
+      "miscoverage": 0.01833333333333333,
+      "coverage_bound": 0.027231139514839877,
+      "coverage_ratio": 0.6732488489268839,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.05,
+      "seed": 99
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04540019718015649,
+      "coverage_ratio": 0.6828164176685443,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 0
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04539235317560547,
+      "coverage_ratio": 0.6829344114431121,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 1
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333333,
+      "coverage_bound": 0.04539876987349616,
+      "coverage_ratio": 0.690180227804493,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 2
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04538641929206789,
+      "coverage_ratio": 0.6903680400892391,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 3
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.0453909547872014,
+      "coverage_ratio": 0.682955451043759,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 4
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333333,
+      "coverage_bound": 0.045401758703559676,
+      "coverage_ratio": 0.6901347927492658,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 5
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04538381477293808,
+      "coverage_ratio": 0.6830628970944282,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 6
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045388066210808146,
+      "coverage_ratio": 0.6829989155303129,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 7
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.031333333333333345,
+      "coverage_bound": 0.04539059333205746,
+      "coverage_ratio": 0.6903045550454159,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 8
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04540070324798671,
+      "coverage_ratio": 0.690150836699271,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 9
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333333,
+      "coverage_bound": 0.04540357040923286,
+      "coverage_ratio": 0.6901072548021833,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 10
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04539399290054341,
+      "coverage_ratio": 0.6829097424392667,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 11
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045385401842409814,
+      "coverage_ratio": 0.683039011258295,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 12
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045381733780703266,
+      "coverage_ratio": 0.6904393182672224,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 13
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04538035874106511,
+      "coverage_ratio": 0.6831149171138617,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 14
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04539796148830551,
+      "coverage_ratio": 0.690192517595857,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 15
+    },
+    {
+      "max_regret_ratio": 0.3595397996339351,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04538251353526748,
+      "coverage_ratio": 0.6830824823290012,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 16
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045401019196487494,
+      "coverage_ratio": 0.6828040548129007,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 17
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.04539632017136361,
+      "coverage_ratio": 0.6828747326430894,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 18
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045388601170188364,
+      "coverage_ratio": 0.6903348533665177,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 19
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.045392085142071305,
+      "coverage_ratio": 0.6829384440695783,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 20
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04537724615319072,
+      "coverage_ratio": 0.683161774413237,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 21
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04538938835926515,
+      "coverage_ratio": 0.6829790204404044,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 22
+    },
+    {
+      "max_regret_ratio": 0.3595397996339353,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04538862230655466,
+      "coverage_ratio": 0.6829905475126798,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 23
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04537726249177849,
+      "coverage_ratio": 0.6831615284332462,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 24
+    },
+    {
+      "max_regret_ratio": 0.3595397996339353,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04539563808806032,
+      "coverage_ratio": 0.682884993044154,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 25
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045386639658697624,
+      "coverage_ratio": 0.6903646881319359,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 26
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045401015624619526,
+      "coverage_ratio": 0.6828041085316534,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 27
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04538311753870594,
+      "coverage_ratio": 0.6904182663654618,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 28
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04538537683403787,
+      "coverage_ratio": 0.6903838971726712,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 29
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.045398698387310345,
+      "coverage_ratio": 0.68283896017303,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 30
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04537752481652613,
+      "coverage_ratio": 0.6905033595380679,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 31
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.031333333333333345,
+      "coverage_bound": 0.045397295063883916,
+      "coverage_ratio": 0.6902026495023657,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 32
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045391880056304026,
+      "coverage_ratio": 0.6902849869727253,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 33
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045376144974715045,
+      "coverage_ratio": 0.683178353235475,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 34
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04538575019518674,
+      "coverage_ratio": 0.68303376867587,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 35
+    },
+    {
+      "max_regret_ratio": 0.3620991442258462,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04539625630017623,
+      "coverage_ratio": 0.690218442819297,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 36
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04539130289210651,
+      "coverage_ratio": 0.6829502134734023,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 37
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04540169491039409,
+      "coverage_ratio": 0.6827938926329153,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 38
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04539382973485283,
+      "coverage_ratio": 0.690255339026308,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 39
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04537366999631596,
+      "coverage_ratio": 0.6832156182763484,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 40
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045385283741694135,
+      "coverage_ratio": 0.6903853132584543,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 41
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.04540637219305472,
+      "coverage_ratio": 0.6827235584511576,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 42
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.0453838705477985,
+      "coverage_ratio": 0.6830620576389724,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 43
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04538747047622574,
+      "coverage_ratio": 0.6830078802527233,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 44
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.045404777904252555,
+      "coverage_ratio": 0.682747530785666,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 45
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.04537928573529794,
+      "coverage_ratio": 0.6831310695550876,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 46
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04539729314582624,
+      "coverage_ratio": 0.6902026786637626,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 47
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04542173905381822,
+      "coverage_ratio": 0.6824925827535899,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 48
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045386022747096175,
+      "coverage_ratio": 0.6830296669250094,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 49
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04538829185190376,
+      "coverage_ratio": 0.68299552010349,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 50
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04537562821384663,
+      "coverage_ratio": 0.683186133620078,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 51
+    },
+    {
+      "max_regret_ratio": 0.3595397996339351,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.04539630777457317,
+      "coverage_ratio": 0.6828749191220206,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 52
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04537097693518147,
+      "coverage_ratio": 0.6906030120995017,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 53
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04538553261518996,
+      "coverage_ratio": 0.6830370431661453,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 54
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.04538716164094285,
+      "coverage_ratio": 0.6830125277548867,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 55
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.045387871934421384,
+      "coverage_ratio": 0.6830018390108777,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 56
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.031333333333333345,
+      "coverage_bound": 0.04539970349303228,
+      "coverage_ratio": 0.6901660346337334,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 57
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04539874221849948,
+      "coverage_ratio": 0.682838300911514,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 58
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04539618983019168,
+      "coverage_ratio": 0.6902194534505725,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 59
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045399478921486214,
+      "coverage_ratio": 0.6901694485859883,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 60
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.045394534696581376,
+      "coverage_ratio": 0.6829015917269573,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 61
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045389583198394756,
+      "coverage_ratio": 0.6829760886875988,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 62
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.031333333333333345,
+      "coverage_bound": 0.04538179881873588,
+      "coverage_ratio": 0.69043832877769,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 63
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333333,
+      "coverage_bound": 0.04540235168528962,
+      "coverage_ratio": 0.6901257791782038,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 64
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04539267534244147,
+      "coverage_ratio": 0.6829295644316313,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 65
+    },
+    {
+      "max_regret_ratio": 0.36209914422584616,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.0453844620682432,
+      "coverage_ratio": 0.6903978124984357,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 66
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04539563908242445,
+      "coverage_ratio": 0.6828849780859695,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 67
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.031333333333333345,
+      "coverage_bound": 0.04538924656271635,
+      "coverage_ratio": 0.6903250374521789,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 68
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045385115782132016,
+      "coverage_ratio": 0.6830433164214734,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 69
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04539247428632576,
+      "coverage_ratio": 0.6902759504954401,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 70
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04540988229217151,
+      "coverage_ratio": 0.6900113312721599,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 71
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.031333333333333345,
+      "coverage_bound": 0.045386033403121785,
+      "coverage_ratio": 0.690373909855232,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 72
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045388361487325335,
+      "coverage_ratio": 0.6903384988260294,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 73
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.045403854490213245,
+      "coverage_ratio": 0.682761416361292,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 74
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04540935461024965,
+      "coverage_ratio": 0.6826787182084897,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 75
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045379555361404096,
+      "coverage_ratio": 0.6904724624072176,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 76
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045381001350527125,
+      "coverage_ratio": 0.6904504616659232,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 77
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.0453868010180528,
+      "coverage_ratio": 0.6830179546619648,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 78
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045382034010733076,
+      "coverage_ratio": 0.6904347505870462,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 79
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045401612750519876,
+      "coverage_ratio": 0.6827951282335237,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 80
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045412256552075904,
+      "coverage_ratio": 0.6899752558519582,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 81
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04540059348412227,
+      "coverage_ratio": 0.6828104573311686,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 82
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.045392605870050985,
+      "coverage_ratio": 0.682930609640393,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 83
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.03100000000000001,
+      "coverage_bound": 0.045378210370193045,
+      "coverage_ratio": 0.6831472582788887,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 84
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04540223000257821,
+      "coverage_ratio": 0.6901276287872654,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 85
+    },
+    {
+      "max_regret_ratio": 0.3595397996339353,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04539205116842383,
+      "coverage_ratio": 0.6829389552143569,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 86
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04540548682862732,
+      "coverage_ratio": 0.690078127597087,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 87
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.0453827241040098,
+      "coverage_ratio": 0.6904242517818554,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 88
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045409441044804544,
+      "coverage_ratio": 0.68267741876437,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 89
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045391697863295825,
+      "coverage_ratio": 0.6902877576357367,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 90
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.04540421651616007,
+      "coverage_ratio": 0.6900974345010736,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 91
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.04538814334855764,
+      "coverage_ratio": 0.6829977547646291,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 92
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045418415265286,
+      "coverage_ratio": 0.6898816955703404,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 93
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.04538199618613249,
+      "coverage_ratio": 0.6830902693846853,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 94
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333333,
+      "coverage_bound": 0.04538694170691413,
+      "coverage_ratio": 0.6903600937835406,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 95
+    },
+    {
+      "max_regret_ratio": 0.35953979963393523,
+      "miscoverage": 0.031000000000000003,
+      "coverage_bound": 0.045397580951514714,
+      "coverage_ratio": 0.6828557678680822,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 96
+    },
+    {
+      "max_regret_ratio": 0.3595397996339352,
+      "miscoverage": 0.031,
+      "coverage_bound": 0.045398275101258344,
+      "coverage_ratio": 0.6828453268512121,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 97
+    },
+    {
+      "max_regret_ratio": 0.36209914422584627,
+      "miscoverage": 0.03133333333333334,
+      "coverage_bound": 0.045393948804187026,
+      "coverage_ratio": 0.6902535284712492,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 98
+    },
+    {
+      "max_regret_ratio": 0.3620991442258463,
+      "miscoverage": 0.03133333333333333,
+      "coverage_bound": 0.045402182646921176,
+      "coverage_ratio": 0.6901283486083265,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.2,
+      "seed": 99
+    },
+    {
+      "max_regret_ratio": 0.43173679117025476,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054540323171570045,
+      "coverage_ratio": 0.5133816298066128,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 0
+    },
+    {
+      "max_regret_ratio": 0.43597935566281204,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05453078934137839,
+      "coverage_ratio": 0.5195841409145673,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 1
+    },
+    {
+      "max_regret_ratio": 0.4356985126579129,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054538588388552,
+      "coverage_ratio": 0.5195098401058118,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 2
+    },
+    {
+      "max_regret_ratio": 0.4318111333328271,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452357706673082,
+      "coverage_ratio": 0.5135393073299483,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 3
+    },
+    {
+      "max_regret_ratio": 0.43202259729438613,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452908969001746,
+      "coverage_ratio": 0.5134873910269202,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 4
+    },
+    {
+      "max_regret_ratio": 0.42759349624410975,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05454222108139028,
+      "coverage_ratio": 0.5072522922266268,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 5
+    },
+    {
+      "max_regret_ratio": 0.4318114075539106,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452041141553989,
+      "coverage_ratio": 0.5135691252692783,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 6
+    },
+    {
+      "max_regret_ratio": 0.43165289459650913,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452557880157722,
+      "coverage_ratio": 0.513520454352152,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 7
+    },
+    {
+      "max_regret_ratio": 0.43585446577423703,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05452865036401378,
+      "coverage_ratio": 0.5196045224701166,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 8
+    },
+    {
+      "max_regret_ratio": 0.43590854914478794,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05454093825791656,
+      "coverage_ratio": 0.5194874572811512,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 9
+    },
+    {
+      "max_regret_ratio": 0.4318143028615014,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05454442306368756,
+      "coverage_ratio": 0.5133430409064266,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 10
+    },
+    {
+      "max_regret_ratio": 0.4276827554338375,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05453278231810152,
+      "coverage_ratio": 0.5073400895864989,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 11
+    },
+    {
+      "max_regret_ratio": 0.4318264723797795,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452234041327146,
+      "coverage_ratio": 0.5135509552187975,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 12
+    },
+    {
+      "max_regret_ratio": 0.43579685335616497,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05451788207552797,
+      "coverage_ratio": 0.5197071539587856,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 13
+    },
+    {
+      "max_regret_ratio": 0.4319258722128908,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05451621078138419,
+      "coverage_ratio": 0.5136086972787413,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 14
+    },
+    {
+      "max_regret_ratio": 0.4317662283015051,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05453760585630537,
+      "coverage_ratio": 0.5134072088491354,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 15
+    },
+    {
+      "max_regret_ratio": 0.4397083486374606,
+      "miscoverage": 0.028666666666666667,
+      "coverage_bound": 0.05451882982821886,
+      "coverage_ratio": 0.5258122149171449,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 16
+    },
+    {
+      "max_regret_ratio": 0.43968036018004536,
+      "miscoverage": 0.028666666666666667,
+      "coverage_bound": 0.05454132226871445,
+      "coverage_ratio": 0.5255953738237513,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 17
+    },
+    {
+      "max_regret_ratio": 0.4358256213099433,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05453561095429714,
+      "coverage_ratio": 0.5195382033416241,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 18
+    },
+    {
+      "max_regret_ratio": 0.4358256213099428,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05452622901301518,
+      "coverage_ratio": 0.5196275965933805,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 19
+    },
+    {
+      "max_regret_ratio": 0.4358006514751814,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.0545304635640446,
+      "coverage_ratio": 0.5195872450278471,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 20
+    },
+    {
+      "max_regret_ratio": 0.4358222169735364,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05451242757103983,
+      "coverage_ratio": 0.5197591557706677,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 21
+    },
+    {
+      "max_regret_ratio": 0.43167498343193017,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054527185793933855,
+      "coverage_ratio": 0.5135053201868158,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 22
+    },
+    {
+      "max_regret_ratio": 0.4397045327481888,
+      "miscoverage": 0.028666666666666667,
+      "coverage_bound": 0.05452625470300765,
+      "coverage_ratio": 0.5257406147333539,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 23
+    },
+    {
+      "max_regret_ratio": 0.4318344421249367,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05451244742989489,
+      "coverage_ratio": 0.5136441550530102,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 24
+    },
+    {
+      "max_regret_ratio": 0.43578187064598095,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05453478193020571,
+      "coverage_ratio": 0.5195461012312231,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 25
+    },
+    {
+      "max_regret_ratio": 0.43597935566281126,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054523844909907436,
+      "coverage_ratio": 0.5196503177673908,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 26
+    },
+    {
+      "max_regret_ratio": 0.431762835283224,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05454131792738793,
+      "coverage_ratio": 0.5133722664581928,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 27
+    },
+    {
+      "max_regret_ratio": 0.43175992164103366,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054519563963580576,
+      "coverage_ratio": 0.5135771081864151,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 28
+    },
+    {
+      "max_regret_ratio": 0.4317145046656252,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054522310016967154,
+      "coverage_ratio": 0.513551241524552,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 29
+    },
+    {
+      "max_regret_ratio": 0.42771655461119096,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05453850150243399,
+      "coverage_ratio": 0.5072868873273303,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 30
+    },
+    {
+      "max_regret_ratio": 0.4358544657742364,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054512766274358554,
+      "coverage_ratio": 0.5197559263592284,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 31
+    },
+    {
+      "max_regret_ratio": 0.43176622830150485,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05453679586611409,
+      "coverage_ratio": 0.513414834064308,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 32
+    },
+    {
+      "max_regret_ratio": 0.42761648551054515,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.054530214295556524,
+      "coverage_ratio": 0.5073639820432748,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 33
+    },
+    {
+      "max_regret_ratio": 0.43565570548609167,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054511089134754845,
+      "coverage_ratio": 0.5197719176604882,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 34
+    },
+    {
+      "max_regret_ratio": 0.4318747264649838,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452276381686664,
+      "coverage_ratio": 0.5135469671722362,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 35
+    },
+    {
+      "max_regret_ratio": 0.4275701988105641,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05453553332340835,
+      "coverage_ratio": 0.5073144971847423,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 36
+    },
+    {
+      "max_regret_ratio": 0.4356108061435225,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054529512789461373,
+      "coverage_ratio": 0.5195963045319775,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 37
+    },
+    {
+      "max_regret_ratio": 0.43571345380227566,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054542143545847625,
+      "coverage_ratio": 0.5194759774983283,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 38
+    },
+    {
+      "max_regret_ratio": 0.427739338878069,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05453258400122415,
+      "coverage_ratio": 0.5073419346137276,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 39
+    },
+    {
+      "max_regret_ratio": 0.43181430286150135,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05450808089565205,
+      "coverage_ratio": 0.5136853020674496,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 40
+    },
+    {
+      "max_regret_ratio": 0.4357676997729796,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054522196868321604,
+      "coverage_ratio": 0.5196660252293597,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 41
+    },
+    {
+      "max_regret_ratio": 0.4357965448526388,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054547828396601696,
+      "coverage_ratio": 0.5194218388920958,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 42
+    },
+    {
+      "max_regret_ratio": 0.4317494506027151,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452047920695168,
+      "coverage_ratio": 0.5135684866913245,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 43
+    },
+    {
+      "max_regret_ratio": 0.4317628352832234,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054524854720979815,
+      "coverage_ratio": 0.5135272738145654,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 44
+    },
+    {
+      "max_regret_ratio": 0.4275932497104214,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05454589067389842,
+      "coverage_ratio": 0.5072181666639437,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 45
+    },
+    {
+      "max_regret_ratio": 0.43600498714552455,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054514906592840376,
+      "coverage_ratio": 0.5197355201385311,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 46
+    },
+    {
+      "max_regret_ratio": 0.43181430286150113,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05453679353485418,
+      "coverage_ratio": 0.5134148560110221,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 47
+    },
+    {
+      "max_regret_ratio": 0.42334694548729435,
+      "miscoverage": 0.027333333333333334,
+      "coverage_bound": 0.054566505317599455,
+      "coverage_ratio": 0.5009177914957558,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 48
+    },
+    {
+      "max_regret_ratio": 0.43579654485263863,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054523095088560465,
+      "coverage_ratio": 0.5196574641867309,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 49
+    },
+    {
+      "max_regret_ratio": 0.42753823003309477,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05452585305501487,
+      "coverage_ratio": 0.5074045634600503,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 50
+    },
+    {
+      "max_regret_ratio": 0.42755001493805117,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.054510461032955176,
+      "coverage_ratio": 0.5075478383853759,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 51
+    },
+    {
+      "max_regret_ratio": 0.43192349529884266,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.0545355958868799,
+      "coverage_ratio": 0.5134261310370353,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 52
+    },
+    {
+      "max_regret_ratio": 0.4277393388780683,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05450480757518204,
+      "coverage_ratio": 0.5076004832877214,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 53
+    },
+    {
+      "max_regret_ratio": 0.427639535918647,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05452249936039721,
+      "coverage_ratio": 0.5074357740606906,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 54
+    },
+    {
+      "max_regret_ratio": 0.43585446577423703,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.0545244793495198,
+      "coverage_ratio": 0.5196442711851932,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 55
+    },
+    {
+      "max_regret_ratio": 0.43975594942869384,
+      "miscoverage": 0.028666666666666667,
+      "coverage_bound": 0.05452534267003179,
+      "coverage_ratio": 0.5257494086767552,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 56
+    },
+    {
+      "max_regret_ratio": 0.43171422769540624,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054539723132647946,
+      "coverage_ratio": 0.5133872779643607,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 57
+    },
+    {
+      "max_regret_ratio": 0.439680360180045,
+      "miscoverage": 0.028666666666666667,
+      "coverage_bound": 0.05453855477597058,
+      "coverage_ratio": 0.525622044522842,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 58
+    },
+    {
+      "max_regret_ratio": 0.4275701988105634,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.0545354525338599,
+      "coverage_ratio": 0.5073152487272206,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 59
+    },
+    {
+      "max_regret_ratio": 0.43577166350608926,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054539450182998155,
+      "coverage_ratio": 0.5195016311727656,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 60
+    },
+    {
+      "max_regret_ratio": 0.4275037448990522,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05453344083431081,
+      "coverage_ratio": 0.5073339632231609,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 61
+    },
+    {
+      "max_regret_ratio": 0.435854465774237,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054527422609020396,
+      "coverage_ratio": 0.5196162220336853,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 62
+    },
+    {
+      "max_regret_ratio": 0.431714365443892,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05451796112603978,
+      "coverage_ratio": 0.5135922074427353,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 63
+    },
+    {
+      "max_regret_ratio": 0.4276395359186473,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05454294180345076,
+      "coverage_ratio": 0.507245589472702,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 64
+    },
+    {
+      "max_regret_ratio": 0.4319111767419044,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05453118091407946,
+      "coverage_ratio": 0.5134676992254655,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 65
+    },
+    {
+      "max_regret_ratio": 0.4319111767419046,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452119816868206,
+      "coverage_ratio": 0.5135617143513859,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 66
+    },
+    {
+      "max_regret_ratio": 0.43192587221289197,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05453478313878559,
+      "coverage_ratio": 0.513433782779383,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 67
+    },
+    {
+      "max_regret_ratio": 0.43181430286150047,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.0545270134488358,
+      "coverage_ratio": 0.5135069432378352,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 68
+    },
+    {
+      "max_regret_ratio": 0.431849255475711,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452199272263962,
+      "coverage_ratio": 0.5135542301698252,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 69
+    },
+    {
+      "max_regret_ratio": 0.4318599523029681,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05453093654354947,
+      "coverage_ratio": 0.513470000238097,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 70
+    },
+    {
+      "max_regret_ratio": 0.4319487698864664,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054552094610789324,
+      "coverage_ratio": 0.5132708505469954,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 71
+    },
+    {
+      "max_regret_ratio": 0.4356945223225662,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05452310804036494,
+      "coverage_ratio": 0.5196573407436237,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 72
+    },
+    {
+      "max_regret_ratio": 0.4277164324435416,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.054525937692745614,
+      "coverage_ratio": 0.5074037758427686,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 73
+    },
+    {
+      "max_regret_ratio": 0.4317662283015054,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054544768340791236,
+      "coverage_ratio": 0.5133397913629094,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 74
+    },
+    {
+      "max_regret_ratio": 0.4359763915617739,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05455145326138042,
+      "coverage_ratio": 0.5193873240658806,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 75
+    },
+    {
+      "max_regret_ratio": 0.4359221034992233,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05451523431097809,
+      "coverage_ratio": 0.5197323957502951,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 76
+    },
+    {
+      "max_regret_ratio": 0.427550014938051,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.054516991842440556,
+      "coverage_ratio": 0.507487037190644,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 77
+    },
+    {
+      "max_regret_ratio": 0.4317753419548867,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05452404103303287,
+      "coverage_ratio": 0.5135349374239607,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 78
+    },
+    {
+      "max_regret_ratio": 0.43178549366150554,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054518246990227094,
+      "coverage_ratio": 0.513589514443105,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 79
+    },
+    {
+      "max_regret_ratio": 0.427590889882151,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05454204368701565,
+      "coverage_ratio": 0.5072539420310176,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 80
+    },
+    {
+      "max_regret_ratio": 0.42755001493805034,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05455498030275606,
+      "coverage_ratio": 0.5071336569664012,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 81
+    },
+    {
+      "max_regret_ratio": 0.4317110906471673,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05454080484845254,
+      "coverage_ratio": 0.5133770958789661,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 82
+    },
+    {
+      "max_regret_ratio": 0.43571345380227466,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054531096474949345,
+      "coverage_ratio": 0.5195812144791401,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 83
+    },
+    {
+      "max_regret_ratio": 0.4357424423897941,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05451359953491175,
+      "coverage_ratio": 0.5197479816974482,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 84
+    },
+    {
+      "max_regret_ratio": 0.4356938142828381,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054542793907849996,
+      "coverage_ratio": 0.5194697833265101,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 85
+    },
+    {
+      "max_regret_ratio": 0.4358222169735361,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05453042227127736,
+      "coverage_ratio": 0.5195876384815246,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 86
+    },
+    {
+      "max_regret_ratio": 0.43587984890281584,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05454675231176367,
+      "coverage_ratio": 0.5194320859176598,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 87
+    },
+    {
+      "max_regret_ratio": 0.42755001493805084,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.054519085763843074,
+      "coverage_ratio": 0.5074675460720057,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 88
+    },
+    {
+      "max_regret_ratio": 0.4318143028615012,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054551558314753223,
+      "coverage_ratio": 0.5132758965095875,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 89
+    },
+    {
+      "max_regret_ratio": 0.4358935914663707,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.054529992851684236,
+      "coverage_ratio": 0.5195917301951052,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 90
+    },
+    {
+      "max_regret_ratio": 0.43184925547571057,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05454520835342702,
+      "coverage_ratio": 0.5133356502843166,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 91
+    },
+    {
+      "max_regret_ratio": 0.4276395359186473,
+      "miscoverage": 0.027666666666666666,
+      "coverage_bound": 0.05452567255796871,
+      "coverage_ratio": 0.5074062431280051,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 92
+    },
+    {
+      "max_regret_ratio": 0.4318111333328269,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.054562465606465,
+      "coverage_ratio": 0.5131732902605914,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 93
+    },
+    {
+      "max_regret_ratio": 0.43178549366150676,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.05451820101630992,
+      "coverage_ratio": 0.5135899475410678,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 94
+    },
+    {
+      "max_regret_ratio": 0.4396154616724114,
+      "miscoverage": 0.028666666666666667,
+      "coverage_bound": 0.05452421203231621,
+      "coverage_ratio": 0.5257603108445856,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 95
+    },
+    {
+      "max_regret_ratio": 0.43173679117025454,
+      "miscoverage": 0.028,
+      "coverage_bound": 0.0545371433417215,
+      "coverage_ratio": 0.5134115629151353,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 96
+    },
+    {
+      "max_regret_ratio": 0.4358544657742363,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05453798702970636,
+      "coverage_ratio": 0.5195155684404049,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 97
+    },
+    {
+      "max_regret_ratio": 0.4358798489028165,
+      "miscoverage": 0.028333333333333332,
+      "coverage_bound": 0.05453272872196231,
+      "coverage_ratio": 0.5195656626278903,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 98
+    },
+    {
+      "max_regret_ratio": 0.4397370473407039,
+      "miscoverage": 0.028666666666666667,
+      "coverage_bound": 0.05454273635083149,
+      "coverage_ratio": 0.5255817471693396,
+      "all_regrets_pass": true,
+      "coverage_pass": true,
+      "alpha": 0.5,
+      "seed": 99
+    },
+    {
+      "max_regret_ratio": 1.4760856793188668,
+      "miscoverage": 0.05833333333333334,
+      "coverage_bound": 0.04306078233915803,
+      "coverage_ratio": 1.354674257283221,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 0
+    },
+    {
+      "max_regret_ratio": 1.467697791784611,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.04305263289106049,
+      "coverage_ratio": 1.3471882230004848,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 1
+    },
+    {
+      "max_regret_ratio": 1.4593007779148457,
+      "miscoverage": 0.05766666666666668,
+      "coverage_bound": 0.04305929946164816,
+      "coverage_ratio": 1.3392383849168037,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 2
+    },
+    {
+      "max_regret_ratio": 1.4844826931886321,
+      "miscoverage": 0.05866666666666668,
+      "coverage_bound": 0.04304646787119433,
+      "coverage_ratio": 1.3628683041361684,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 3
+    },
+    {
+      "max_regret_ratio": 1.4509227402164795,
+      "miscoverage": 0.05733333333333334,
+      "coverage_bound": 0.04305118003832101,
+      "coverage_ratio": 1.3317482420295892,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 4
+    },
+    {
+      "max_regret_ratio": 1.4928705807228881,
+      "miscoverage": 0.05900000000000001,
+      "coverage_bound": 0.04306240465488226,
+      "coverage_ratio": 1.3701046300792403,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 5
+    },
+    {
+      "max_regret_ratio": 1.467697791784611,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.04304376188126607,
+      "coverage_ratio": 1.3474658688055643,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 6
+    },
+    {
+      "max_regret_ratio": 1.5012565530120867,
+      "miscoverage": 0.05933333333333335,
+      "coverage_bound": 0.04304817894688386,
+      "coverage_ratio": 1.3783006571902463,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 7
+    },
+    {
+      "max_regret_ratio": 1.4760856793188675,
+      "miscoverage": 0.058333333333333355,
+      "coverage_bound": 0.04305080450468354,
+      "coverage_ratio": 1.3549882285472088,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 8
+    },
+    {
+      "max_regret_ratio": 1.5012630314248987,
+      "miscoverage": 0.05933333333333334,
+      "coverage_bound": 0.043061308109399565,
+      "coverage_ratio": 1.3778804206921402,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 9
+    },
+    {
+      "max_regret_ratio": 1.4509083272128351,
+      "miscoverage": 0.05733333333333333,
+      "coverage_bound": 0.0430642868874173,
+      "coverage_ratio": 1.3313429172348659,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 10
+    },
+    {
+      "max_regret_ratio": 1.4257244966939915,
+      "miscoverage": 0.05633333333333334,
+      "coverage_bound": 0.043054336475480307,
+      "coverage_ratio": 1.3084241436496298,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 11
+    },
+    {
+      "max_regret_ratio": 1.4760902424866216,
+      "miscoverage": 0.05833333333333334,
+      "coverage_bound": 0.04304541078362328,
+      "coverage_ratio": 1.3551580126986822,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 12
+    },
+    {
+      "max_regret_ratio": 1.5432252849349513,
+      "miscoverage": 0.06100000000000001,
+      "coverage_bound": 0.04304159980594566,
+      "coverage_ratio": 1.4172335664803433,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 13
+    },
+    {
+      "max_regret_ratio": 1.4760902424866216,
+      "miscoverage": 0.058333333333333355,
+      "coverage_bound": 0.04304017118551123,
+      "coverage_ratio": 1.355322986098399,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 14
+    },
+    {
+      "max_regret_ratio": 1.5180479328289196,
+      "miscoverage": 0.06,
+      "coverage_bound": 0.04305845960113626,
+      "coverage_ratio": 1.3934544002688074,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 15
+    },
+    {
+      "max_regret_ratio": 1.4844781300208776,
+      "miscoverage": 0.058666666666666686,
+      "coverage_bound": 0.04304240994350516,
+      "coverage_ratio": 1.3629967918541033,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 16
+    },
+    {
+      "max_regret_ratio": 1.5012630314248985,
+      "miscoverage": 0.059333333333333335,
+      "coverage_bound": 0.04306163635828893,
+      "coverage_ratio": 1.377869917428539,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 17
+    },
+    {
+      "max_regret_ratio": 1.4676932286168562,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.04305675437424581,
+      "coverage_ratio": 1.347059267307255,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 18
+    },
+    {
+      "max_regret_ratio": 1.484478130020878,
+      "miscoverage": 0.058666666666666686,
+      "coverage_bound": 0.04304873474497208,
+      "coverage_ratio": 1.3627965377895042,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 19
+    },
+    {
+      "max_regret_ratio": 1.4676932286168565,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.04305235441844302,
+      "coverage_ratio": 1.3471969369264887,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 20
+    },
+    {
+      "max_regret_ratio": 1.5012675945926532,
+      "miscoverage": 0.059333333333333335,
+      "coverage_bound": 0.04303693729788942,
+      "coverage_ratio": 1.378660682163438,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 21
+    },
+    {
+      "max_regret_ratio": 1.5432252849349513,
+      "miscoverage": 0.06100000000000001,
+      "coverage_bound": 0.04304955259714347,
+      "coverage_ratio": 1.416971752780716,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 22
+    },
+    {
+      "max_regret_ratio": 1.4341279889765688,
+      "miscoverage": 0.056666666666666664,
+      "coverage_bound": 0.04304875670467005,
+      "coverage_ratio": 1.3163368934304043,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 23
+    },
+    {
+      "max_regret_ratio": 1.467697791784611,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.04303695427324833,
+      "coverage_ratio": 1.3476790116639987,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 24
+    },
+    {
+      "max_regret_ratio": 1.4760856793188668,
+      "miscoverage": 0.058333333333333334,
+      "coverage_bound": 0.04305604573043435,
+      "coverage_ratio": 1.3548232854114646,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 25
+    },
+    {
+      "max_regret_ratio": 1.5096554821269095,
+      "miscoverage": 0.05966666666666669,
+      "coverage_bound": 0.043046696822649194,
+      "coverage_ratio": 1.3860916416535085,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 26
+    },
+    {
+      "max_regret_ratio": 1.534832834232941,
+      "miscoverage": 0.060666666666666674,
+      "coverage_bound": 0.04306163264736332,
+      "coverage_ratio": 1.4088334077686513,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 27
+    },
+    {
+      "max_regret_ratio": 1.5684026370409831,
+      "miscoverage": 0.06200000000000002,
+      "coverage_bound": 0.04304303748108747,
+      "coverage_ratio": 1.4404187907798558,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 28
+    },
+    {
+      "max_regret_ratio": 1.5096554821269093,
+      "miscoverage": 0.05966666666666667,
+      "coverage_bound": 0.043045384800949396,
+      "coverage_ratio": 1.386133889674293,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 29
+    },
+    {
+      "max_regret_ratio": 1.4928751438906427,
+      "miscoverage": 0.05900000000000002,
+      "coverage_bound": 0.04305922519211972,
+      "coverage_ratio": 1.3702057976370094,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 30
+    },
+    {
+      "max_regret_ratio": 1.4844781300208774,
+      "miscoverage": 0.05866666666666668,
+      "coverage_bound": 0.043037226821631816,
+      "coverage_ratio": 1.3631609422654303,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 31
+    },
+    {
+      "max_regret_ratio": 1.4425158765108248,
+      "miscoverage": 0.057000000000000016,
+      "coverage_bound": 0.043057767227913914,
+      "coverage_ratio": 1.3238029667977649,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 32
+    },
+    {
+      "max_regret_ratio": 1.5180479328289198,
+      "miscoverage": 0.06000000000000002,
+      "coverage_bound": 0.04305214134512877,
+      "coverage_ratio": 1.3936589011684284,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 33
+    },
+    {
+      "max_regret_ratio": 1.467697791784611,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.043035793201597713,
+      "coverage_ratio": 1.3477153709774483,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 34
+    },
+    {
+      "max_regret_ratio": 1.4005581861685268,
+      "miscoverage": 0.05533333333333335,
+      "coverage_bound": 0.043045772707771594,
+      "coverage_ratio": 1.2854533640034607,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 35
+    },
+    {
+      "max_regret_ratio": 1.476085679318867,
+      "miscoverage": 0.058333333333333355,
+      "coverage_bound": 0.043056688015932085,
+      "coverage_ratio": 1.3548030752330165,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 36
+    },
+    {
+      "max_regret_ratio": 1.5012565530120865,
+      "miscoverage": 0.05933333333333334,
+      "coverage_bound": 0.04305154170151587,
+      "coverage_ratio": 1.3781929981672218,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 37
+    },
+    {
+      "max_regret_ratio": 1.4173430875725477,
+      "miscoverage": 0.056,
+      "coverage_bound": 0.04306233837824283,
+      "coverage_ratio": 1.300440294442856,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 38
+    },
+    {
+      "max_regret_ratio": 1.45091289038059,
+      "miscoverage": 0.05733333333333334,
+      "coverage_bound": 0.04305416695547605,
+      "coverage_ratio": 1.3316558509336371,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 39
+    },
+    {
+      "max_regret_ratio": 1.4760902424866216,
+      "miscoverage": 0.05833333333333334,
+      "coverage_bound": 0.04303322175445096,
+      "coverage_ratio": 1.3555418570839373,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 40
+    },
+    {
+      "max_regret_ratio": 1.509655482126909,
+      "miscoverage": 0.059666666666666666,
+      "coverage_bound": 0.04304528808180841,
+      "coverage_ratio": 1.3861370042005297,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 41
+    },
+    {
+      "max_regret_ratio": 1.5180524959966744,
+      "miscoverage": 0.06000000000000002,
+      "coverage_bound": 0.04306719772885038,
+      "coverage_ratio": 1.3931716750590089,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 42
+    },
+    {
+      "max_regret_ratio": 1.5180414544161078,
+      "miscoverage": 0.06000000000000001,
+      "coverage_bound": 0.04304381982921389,
+      "coverage_ratio": 1.3939283325240095,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 43
+    },
+    {
+      "max_regret_ratio": 1.434123425808814,
+      "miscoverage": 0.05666666666666668,
+      "coverage_bound": 0.04304756000557077,
+      "coverage_ratio": 1.3163734868906265,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 44
+    },
+    {
+      "max_regret_ratio": 1.4844781300208776,
+      "miscoverage": 0.05866666666666668,
+      "coverage_bound": 0.043065541385098355,
+      "coverage_ratio": 1.3622646965484722,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 45
+    },
+    {
+      "max_regret_ratio": 1.45091289038059,
+      "miscoverage": 0.05733333333333333,
+      "coverage_bound": 0.043039056365891476,
+      "coverage_ratio": 1.332123382211746,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 46
+    },
+    {
+      "max_regret_ratio": 1.4928641023100762,
+      "miscoverage": 0.05900000000000001,
+      "coverage_bound": 0.043057765235171026,
+      "coverage_ratio": 1.3702522571191602,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 47
+    },
+    {
+      "max_regret_ratio": 1.4844781300208776,
+      "miscoverage": 0.05866666666666668,
+      "coverage_bound": 0.04308316248764246,
+      "coverage_ratio": 1.361707527470715,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 48
+    },
+    {
+      "max_regret_ratio": 1.4593053410826005,
+      "miscoverage": 0.05766666666666668,
+      "coverage_bound": 0.04304605587779921,
+      "coverage_ratio": 1.3396504160653655,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 49
+    },
+    {
+      "max_regret_ratio": 1.5012565530120867,
+      "miscoverage": 0.05933333333333335,
+      "coverage_bound": 0.043048413377622496,
+      "coverage_ratio": 1.3782931513145176,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 50
+    },
+    {
+      "max_regret_ratio": 1.4676932286168565,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.04303525629952187,
+      "coverage_ratio": 1.3477321848933523,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 51
+    },
+    {
+      "max_regret_ratio": 1.4425204396785793,
+      "miscoverage": 0.05700000000000001,
+      "coverage_bound": 0.04305674149472835,
+      "coverage_ratio": 1.3238345035231893,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 52
+    },
+    {
+      "max_regret_ratio": 1.4593053410826005,
+      "miscoverage": 0.05766666666666668,
+      "coverage_bound": 0.043030423711883925,
+      "coverage_ratio": 1.3401370865595401,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 53
+    },
+    {
+      "max_regret_ratio": 1.4173385244047931,
+      "miscoverage": 0.05600000000000001,
+      "coverage_bound": 0.04304554665116616,
+      "coverage_ratio": 1.300947585909747,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 54
+    },
+    {
+      "max_regret_ratio": 1.434123425808814,
+      "miscoverage": 0.05666666666666668,
+      "coverage_bound": 0.04304723913941896,
+      "coverage_ratio": 1.3163832988949162,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 55
+    },
+    {
+      "max_regret_ratio": 1.4257355382745582,
+      "miscoverage": 0.05633333333333335,
+      "coverage_bound": 0.043047977102565416,
+      "coverage_ratio": 1.3086174339647705,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 56
+    },
+    {
+      "max_regret_ratio": 1.4676867502040445,
+      "miscoverage": 0.05800000000000002,
+      "coverage_bound": 0.04306026943119556,
+      "coverage_ratio": 1.346949305384076,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 57
+    },
+    {
+      "max_regret_ratio": 1.4676932286168565,
+      "miscoverage": 0.05800000000000002,
+      "coverage_bound": 0.04305927072989443,
+      "coverage_ratio": 1.3469805460437767,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 58
+    },
+    {
+      "max_regret_ratio": 1.434123425808814,
+      "miscoverage": 0.056666666666666664,
+      "coverage_bound": 0.0430566189576171,
+      "coverage_ratio": 1.3160965268184817,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 59
+    },
+    {
+      "max_regret_ratio": 1.4425204396785793,
+      "miscoverage": 0.05700000000000001,
+      "coverage_bound": 0.04306003611620926,
+      "coverage_ratio": 1.3237332139288027,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 60
+    },
+    {
+      "max_regret_ratio": 1.4760856793188668,
+      "miscoverage": 0.05833333333333334,
+      "coverage_bound": 0.04305489937084843,
+      "coverage_ratio": 1.3548593583017319,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 61
+    },
+    {
+      "max_regret_ratio": 1.4928705807228881,
+      "miscoverage": 0.05900000000000002,
+      "coverage_bound": 0.043049755025602515,
+      "coverage_ratio": 1.3705072180994198,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 62
+    },
+    {
+      "max_regret_ratio": 1.5264339051181182,
+      "miscoverage": 0.06033333333333334,
+      "coverage_bound": 0.04304166737821462,
+      "coverage_ratio": 1.4017424744068079,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 63
+    },
+    {
+      "max_regret_ratio": 1.4928705807228881,
+      "miscoverage": 0.05900000000000002,
+      "coverage_bound": 0.043063020721101096,
+      "coverage_ratio": 1.3700850291510025,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 64
+    },
+    {
+      "max_regret_ratio": 1.4425093980980128,
+      "miscoverage": 0.057000000000000016,
+      "coverage_bound": 0.04305296760513731,
+      "coverage_ratio": 1.3239505467492667,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 65
+    },
+    {
+      "max_regret_ratio": 1.4760856793188668,
+      "miscoverage": 0.058333333333333334,
+      "coverage_bound": 0.04304443439600402,
+      "coverage_ratio": 1.3551887520851857,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 66
+    },
+    {
+      "max_regret_ratio": 1.4928751438906427,
+      "miscoverage": 0.05900000000000001,
+      "coverage_bound": 0.04305604676351989,
+      "coverage_ratio": 1.3703069472227758,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 67
+    },
+    {
+      "max_regret_ratio": 1.459300777914846,
+      "miscoverage": 0.057666666666666686,
+      "coverage_bound": 0.04304940527732548,
+      "coverage_ratio": 1.339546186414804,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 68
+    },
+    {
+      "max_regret_ratio": 1.4844781300208776,
+      "miscoverage": 0.058666666666666686,
+      "coverage_bound": 0.04304511357864807,
+      "coverage_ratio": 1.3629111829261724,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 69
+    },
+    {
+      "max_regret_ratio": 1.459300777914846,
+      "miscoverage": 0.057666666666666686,
+      "coverage_bound": 0.04305275871862979,
+      "coverage_ratio": 1.3394418472355214,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 70
+    },
+    {
+      "max_regret_ratio": 1.4425204396785793,
+      "miscoverage": 0.05700000000000001,
+      "coverage_bound": 0.043070844436683284,
+      "coverage_ratio": 1.3234010325428704,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 71
+    },
+    {
+      "max_regret_ratio": 1.5348328342329407,
+      "miscoverage": 0.06066666666666667,
+      "coverage_bound": 0.04304606694896119,
+      "coverage_ratio": 1.4093428498031622,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 72
+    },
+    {
+      "max_regret_ratio": 1.4257309751068037,
+      "miscoverage": 0.05633333333333335,
+      "coverage_bound": 0.04304848572561017,
+      "coverage_ratio": 1.3086019724921436,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 73
+    },
+    {
+      "max_regret_ratio": 1.4844716516080656,
+      "miscoverage": 0.05866666666666668,
+      "coverage_bound": 0.04306458202669794,
+      "coverage_ratio": 1.3622950439945338,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 74
+    },
+    {
+      "max_regret_ratio": 1.4928751438906427,
+      "miscoverage": 0.05900000000000001,
+      "coverage_bound": 0.043070296219426284,
+      "coverage_ratio": 1.369853592355579,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 75
+    },
+    {
+      "max_regret_ratio": 1.4844826931886321,
+      "miscoverage": 0.058666666666666666,
+      "coverage_bound": 0.04303933649922193,
+      "coverage_ratio": 1.363094123621707,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 76
+    },
+    {
+      "max_regret_ratio": 1.45091289038059,
+      "miscoverage": 0.057333333333333354,
+      "coverage_bound": 0.04304083883577884,
+      "coverage_ratio": 1.3320682143786078,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 77
+    },
+    {
+      "max_regret_ratio": 1.5348373974006955,
+      "miscoverage": 0.06066666666666667,
+      "coverage_bound": 0.04304686446802791,
+      "coverage_ratio": 1.4093167392418433,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 78
+    },
+    {
+      "max_regret_ratio": 1.534832834232941,
+      "miscoverage": 0.060666666666666674,
+      "coverage_bound": 0.043041911734511766,
+      "coverage_ratio": 1.4094789060687345,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 79
+    },
+    {
+      "max_regret_ratio": 1.4928751438906427,
+      "miscoverage": 0.05900000000000002,
+      "coverage_bound": 0.04306225301986648,
+      "coverage_ratio": 1.370109454625627,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 80
+    },
+    {
+      "max_regret_ratio": 1.5096554821269093,
+      "miscoverage": 0.05966666666666669,
+      "coverage_bound": 0.0430733110874847,
+      "coverage_ratio": 1.3852351992508725,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 81
+    },
+    {
+      "max_regret_ratio": 1.534832834232941,
+      "miscoverage": 0.060666666666666674,
+      "coverage_bound": 0.043061194072208125,
+      "coverage_ratio": 1.4088477566352762,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 82
+    },
+    {
+      "max_regret_ratio": 1.4928705807228881,
+      "miscoverage": 0.05900000000000002,
+      "coverage_bound": 0.04305289542706235,
+      "coverage_ratio": 1.3704072493789483,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 83
+    },
+    {
+      "max_regret_ratio": 1.476085679318867,
+      "miscoverage": 0.058333333333333355,
+      "coverage_bound": 0.04303793909294542,
+      "coverage_ratio": 1.3553932777161044,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 84
+    },
+    {
+      "max_regret_ratio": 1.4760902424866216,
+      "miscoverage": 0.058333333333333355,
+      "coverage_bound": 0.043062894301391985,
+      "coverage_ratio": 1.3546078190905009,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 85
+    },
+    {
+      "max_regret_ratio": 1.417338524404793,
+      "miscoverage": 0.05600000000000001,
+      "coverage_bound": 0.043052319121617194,
+      "coverage_ratio": 1.3007429365606833,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 86
+    },
+    {
+      "max_regret_ratio": 1.492870580722888,
+      "miscoverage": 0.05900000000000001,
+      "coverage_bound": 0.04306627790369073,
+      "coverage_ratio": 1.3699814070754366,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 87
+    },
+    {
+      "max_regret_ratio": 1.4509083272128354,
+      "miscoverage": 0.057333333333333354,
+      "coverage_bound": 0.04304262871683556,
+      "coverage_ratio": 1.3320128217658826,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 88
+    },
+    {
+      "max_regret_ratio": 1.4341279889765688,
+      "miscoverage": 0.056666666666666685,
+      "coverage_bound": 0.04307038601771279,
+      "coverage_ratio": 1.315675848444042,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 89
+    },
+    {
+      "max_regret_ratio": 1.526444946698685,
+      "miscoverage": 0.06033333333333334,
+      "coverage_bound": 0.04305195205612338,
+      "coverage_ratio": 1.4014076122421024,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 90
+    },
+    {
+      "max_regret_ratio": 1.526444946698685,
+      "miscoverage": 0.06033333333333334,
+      "coverage_bound": 0.04306495814486875,
+      "coverage_ratio": 1.4009843718035087,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 91
+    },
+    {
+      "max_regret_ratio": 1.4425158765108248,
+      "miscoverage": 0.057000000000000016,
+      "coverage_bound": 0.043048259089474156,
+      "coverage_ratio": 1.324095357294884,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 92
+    },
+    {
+      "max_regret_ratio": 1.4760902424866216,
+      "miscoverage": 0.058333333333333334,
+      "coverage_bound": 0.04307970941164116,
+      "coverage_ratio": 1.3540790810805767,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 93
+    },
+    {
+      "max_regret_ratio": 1.467697791784611,
+      "miscoverage": 0.05800000000000002,
+      "coverage_bound": 0.0430418724360752,
+      "coverage_ratio": 1.3475250196454693,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 94
+    },
+    {
+      "max_regret_ratio": 1.5180414544161076,
+      "miscoverage": 0.06000000000000001,
+      "coverage_bound": 0.04304701063762147,
+      "coverage_ratio": 1.3938250092461069,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 95
+    },
+    {
+      "max_regret_ratio": 1.4257244966939917,
+      "miscoverage": 0.05633333333333334,
+      "coverage_bound": 0.04305806424734769,
+      "coverage_ratio": 1.308310866223007,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 96
+    },
+    {
+      "max_regret_ratio": 1.4425204396785793,
+      "miscoverage": 0.05700000000000001,
+      "coverage_bound": 0.04305878542507417,
+      "coverage_ratio": 1.3237716632575411,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 97
+    },
+    {
+      "max_regret_ratio": 1.4676932286168562,
+      "miscoverage": 0.05800000000000001,
+      "coverage_bound": 0.04305429066184303,
+      "coverage_ratio": 1.3471363506030922,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 98
+    },
+    {
+      "max_regret_ratio": 1.4593007779148457,
+      "miscoverage": 0.05766666666666668,
+      "coverage_bound": 0.04306284510221504,
+      "coverage_ratio": 1.339128116820606,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.8,
+      "seed": 99
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.02402680946593608,
+      "coverage_ratio": 8.49051557549579,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 0
+    },
+    {
+      "max_regret_ratio": 10.90978460412242,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.02402145837355157,
+      "coverage_ratio": 8.478530466364626,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 1
+    },
+    {
+      "max_regret_ratio": 10.874117658189947,
+      "miscoverage": 0.203,
+      "coverage_bound": 0.024025835776484247,
+      "coverage_ratio": 8.449237807522609,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 2
+    },
+    {
+      "max_regret_ratio": 10.927621613972878,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024017410315594775,
+      "coverage_ratio": 8.493838316429166,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 3
+    },
+    {
+      "max_regret_ratio": 10.874121195074169,
+      "miscoverage": 0.203,
+      "coverage_bound": 0.024020504404030432,
+      "coverage_ratio": 8.451113123417107,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 4
+    },
+    {
+      "max_regret_ratio": 10.96327966926443,
+      "miscoverage": 0.20466666666666666,
+      "coverage_bound": 0.02402787471460527,
+      "coverage_ratio": 8.51788471088792,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 5
+    },
+    {
+      "max_regret_ratio": 10.90978460412242,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.024015633521214247,
+      "coverage_ratio": 8.480586884654008,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 6
+    },
+    {
+      "max_regret_ratio": 10.96327966926443,
+      "miscoverage": 0.20466666666666666,
+      "coverage_bound": 0.02401853383567077,
+      "coverage_ratio": 8.521197341475897,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 7
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024020257821962723,
+      "coverage_ratio": 8.492831405559448,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 8
+    },
+    {
+      "max_regret_ratio": 10.963285023021129,
+      "miscoverage": 0.20466666666666666,
+      "coverage_bound": 0.024027154698274752,
+      "coverage_ratio": 8.518139964419614,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 9
+    },
+    {
+      "max_regret_ratio": 10.874112304433249,
+      "miscoverage": 0.203,
+      "coverage_bound": 0.024029110631846838,
+      "coverage_ratio": 8.448086286262928,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 10
+    },
+    {
+      "max_regret_ratio": 10.784950293358765,
+      "miscoverage": 0.20133333333333334,
+      "coverage_bound": 0.0240225769791935,
+      "coverage_ratio": 8.38100481508344,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 11
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.02401671621535543,
+      "coverage_ratio": 8.49408379441856,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 12
+    },
+    {
+      "max_regret_ratio": 11.052452387852309,
+      "miscoverage": 0.20633333333333334,
+      "coverage_bound": 0.024014213871718964,
+      "coverage_ratio": 8.592133577036547,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 13
+    },
+    {
+      "max_regret_ratio": 10.927618077088656,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024013275820252325,
+      "coverage_ratio": 8.495300746429207,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 14
+    },
+    {
+      "max_regret_ratio": 11.01678008816314,
+      "miscoverage": 0.20566666666666666,
+      "coverage_bound": 0.024025284306317663,
+      "coverage_ratio": 8.56042592647217,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 15
+    },
+    {
+      "max_regret_ratio": 10.945446196298194,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.024014745819363956,
+      "coverage_ratio": 8.508661089744786,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 16
+    },
+    {
+      "max_regret_ratio": 10.981113142230667,
+      "miscoverage": 0.205,
+      "coverage_bound": 0.024027370233795937,
+      "coverage_ratio": 8.531936620831488,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 17
+    },
+    {
+      "max_regret_ratio": 10.909779250365721,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.02402416461921449,
+      "coverage_ratio": 8.477575386899172,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 18
+    },
+    {
+      "max_regret_ratio": 10.945446196298194,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.02401889878198592,
+      "coverage_ratio": 8.50718990858076,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 19
+    },
+    {
+      "max_regret_ratio": 10.909779250365721,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.024021275523298986,
+      "coverage_ratio": 8.47859500504559,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 20
+    },
+    {
+      "max_regret_ratio": 10.981118495987365,
+      "miscoverage": 0.205,
+      "coverage_bound": 0.024011152409174796,
+      "coverage_ratio": 8.537699336816019,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 21
+    },
+    {
+      "max_regret_ratio": 11.070280507061849,
+      "miscoverage": 0.20666666666666667,
+      "coverage_bound": 0.02401943579763084,
+      "coverage_ratio": 8.604143261643609,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 22
+    },
+    {
+      "max_regret_ratio": 10.856278831467012,
+      "miscoverage": 0.20266666666666666,
+      "coverage_bound": 0.024018913201093364,
+      "coverage_ratio": 8.437795039679026,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 23
+    },
+    {
+      "max_regret_ratio": 10.90978460412242,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.02401116355539628,
+      "coverage_ratio": 8.482165647524171,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 24
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024023699309453233,
+      "coverage_ratio": 8.491614774737327,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 25
+    },
+    {
+      "max_regret_ratio": 10.998946615196903,
+      "miscoverage": 0.20533333333333334,
+      "coverage_bound": 0.02401756064876491,
+      "coverage_ratio": 8.549300086555313,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 26
+    },
+    {
+      "max_regret_ratio": 11.052447034095612,
+      "miscoverage": 0.20633333333333334,
+      "coverage_bound": 0.02402736779711939,
+      "coverage_ratio": 8.587429762409114,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 27
+    },
+    {
+      "max_regret_ratio": 11.123780925960558,
+      "miscoverage": 0.20766666666666667,
+      "coverage_bound": 0.024015157869503125,
+      "coverage_ratio": 8.64731632392818,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 28
+    },
+    {
+      "max_regret_ratio": 10.998946615196903,
+      "miscoverage": 0.20533333333333334,
+      "coverage_bound": 0.024016699154731178,
+      "coverage_ratio": 8.549606755301493,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 29
+    },
+    {
+      "max_regret_ratio": 10.981113142230667,
+      "miscoverage": 0.205,
+      "coverage_bound": 0.024025787009529762,
+      "coverage_ratio": 8.532498848786402,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 30
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024011342513905944,
+      "coverage_ratio": 8.495984757281077,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 31
+    },
+    {
+      "max_regret_ratio": 10.856278831467012,
+      "miscoverage": 0.20266666666666666,
+      "coverage_bound": 0.02402482967964844,
+      "coverage_ratio": 8.43571710472298,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 32
+    },
+    {
+      "max_regret_ratio": 11.01678008816314,
+      "miscoverage": 0.20566666666666666,
+      "coverage_bound": 0.024021135615456372,
+      "coverage_ratio": 8.561904397822502,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 33
+    },
+    {
+      "max_regret_ratio": 10.90978460412242,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.024010401182296533,
+      "coverage_ratio": 8.482434971425432,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 34
+    },
+    {
+      "max_regret_ratio": 10.767116820392529,
+      "miscoverage": 0.201,
+      "coverage_bound": 0.024016953860360825,
+      "coverage_ratio": 8.369087985456131,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 35
+    },
+    {
+      "max_regret_ratio": 10.90978460412242,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.024024121047003705,
+      "coverage_ratio": 8.477590762558533,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 36
+    },
+    {
+      "max_regret_ratio": 10.981105935193058,
+      "miscoverage": 0.205,
+      "coverage_bound": 0.024020741878575346,
+      "coverage_ratio": 8.534290948892142,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 37
+    },
+    {
+      "max_regret_ratio": 10.802783766325001,
+      "miscoverage": 0.20166666666666666,
+      "coverage_bound": 0.02402783119586449,
+      "coverage_ratio": 8.393044924561321,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 38
+    },
+    {
+      "max_regret_ratio": 10.891945777399485,
+      "miscoverage": 0.20333333333333334,
+      "coverage_bound": 0.02402246566910813,
+      "coverage_ratio": 8.46429904965215,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 39
+    },
+    {
+      "max_regret_ratio": 10.909788141006642,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.02400871274233957,
+      "coverage_ratio": 8.48303150828652,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 40
+    },
+    {
+      "max_regret_ratio": 10.998946615196903,
+      "miscoverage": 0.20533333333333334,
+      "coverage_bound": 0.024016635647454595,
+      "coverage_ratio": 8.549629363057585,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 41
+    },
+    {
+      "max_regret_ratio": 11.016785441919836,
+      "miscoverage": 0.20566666666666666,
+      "coverage_bound": 0.024031021960347794,
+      "coverage_ratio": 8.558382036603579,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 42
+    },
+    {
+      "max_regret_ratio": 11.034597254066432,
+      "miscoverage": 0.206,
+      "coverage_bound": 0.024015671570690657,
+      "coverage_ratio": 8.577732227626218,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 43
+    },
+    {
+      "max_regret_ratio": 10.838445358500776,
+      "miscoverage": 0.20233333333333334,
+      "coverage_bound": 0.02401812742861302,
+      "coverage_ratio": 8.424192682577399,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 44
+    },
+    {
+      "max_regret_ratio": 10.945446196298194,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.02402993436475817,
+      "coverage_ratio": 8.503283039882314,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 45
+    },
+    {
+      "max_regret_ratio": 10.891945777399485,
+      "miscoverage": 0.20333333333333334,
+      "coverage_bound": 0.024012543815239217,
+      "coverage_ratio": 8.467796452464597,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 46
+    },
+    {
+      "max_regret_ratio": 10.945446196298194,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.024024828371172275,
+      "coverage_ratio": 8.505090241498488,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 47
+    },
+    {
+      "max_regret_ratio": 10.945446196298194,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.024041504868963892,
+      "coverage_ratio": 8.499190647467127,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 48
+    },
+    {
+      "max_regret_ratio": 10.891951131156183,
+      "miscoverage": 0.20333333333333334,
+      "coverage_bound": 0.024017139794228693,
+      "coverage_ratio": 8.46617603409188,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 49
+    },
+    {
+      "max_regret_ratio": 10.981105935193058,
+      "miscoverage": 0.205,
+      "coverage_bound": 0.024018687766796387,
+      "coverage_ratio": 8.535020813393208,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 50
+    },
+    {
+      "max_regret_ratio": 10.909779250365721,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.024010048646365578,
+      "coverage_ratio": 8.48255951774158,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 51
+    },
+    {
+      "max_regret_ratio": 10.85628418522371,
+      "miscoverage": 0.20266666666666666,
+      "coverage_bound": 0.024024156162262708,
+      "coverage_ratio": 8.435953600110905,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 52
+    },
+    {
+      "max_regret_ratio": 10.909779250365721,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.02400687552057082,
+      "coverage_ratio": 8.483680706060662,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 53
+    },
+    {
+      "max_regret_ratio": 10.784950293358765,
+      "miscoverage": 0.20133333333333334,
+      "coverage_bound": 0.024016805428083435,
+      "coverage_ratio": 8.38301887968453,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 54
+    },
+    {
+      "max_regret_ratio": 10.838445358500776,
+      "miscoverage": 0.20233333333333334,
+      "coverage_bound": 0.0240179167426783,
+      "coverage_ratio": 8.424266579865353,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 55
+    },
+    {
+      "max_regret_ratio": 10.820617239291238,
+      "miscoverage": 0.202,
+      "coverage_bound": 0.02401840130134982,
+      "coverage_ratio": 8.410218376551471,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 56
+    },
+    {
+      "max_regret_ratio": 10.909772043328113,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.024026472679366653,
+      "coverage_ratio": 8.47676100377275,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 57
+    },
+    {
+      "max_regret_ratio": 10.92760551629435,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024025816910602415,
+      "coverage_ratio": 8.490866335952818,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 58
+    },
+    {
+      "max_regret_ratio": 10.838445358500776,
+      "miscoverage": 0.20233333333333334,
+      "coverage_bound": 0.024024075701919466,
+      "coverage_ratio": 8.42210688326991,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 59
+    },
+    {
+      "max_regret_ratio": 10.85628418522371,
+      "miscoverage": 0.20266666666666666,
+      "coverage_bound": 0.024026319479688304,
+      "coverage_ratio": 8.435194031195655,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 60
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.02402294658717334,
+      "coverage_ratio": 8.491880846495427,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 61
+    },
+    {
+      "max_regret_ratio": 10.96327966926443,
+      "miscoverage": 0.20466666666666666,
+      "coverage_bound": 0.024019568715643577,
+      "coverage_ratio": 8.520830206804272,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 62
+    },
+    {
+      "max_regret_ratio": 11.01678008816314,
+      "miscoverage": 0.20566666666666666,
+      "coverage_bound": 0.024014258240604585,
+      "coverage_ratio": 8.564356417176963,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 63
+    },
+    {
+      "max_regret_ratio": 10.981105935193058,
+      "miscoverage": 0.205,
+      "coverage_bound": 0.024028279237710653,
+      "coverage_ratio": 8.531613852658548,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 64
+    },
+    {
+      "max_regret_ratio": 10.856271624429404,
+      "miscoverage": 0.20266666666666666,
+      "coverage_bound": 0.02402167815302639,
+      "coverage_ratio": 8.436823829526395,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 65
+    },
+    {
+      "max_regret_ratio": 10.945438989260586,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.02401607510438847,
+      "coverage_ratio": 8.50819013703015,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 66
+    },
+    {
+      "max_regret_ratio": 10.963285023021129,
+      "miscoverage": 0.20466666666666666,
+      "coverage_bound": 0.02402369998779779,
+      "coverage_ratio": 8.519364909261343,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 67
+    },
+    {
+      "max_regret_ratio": 10.891945777399485,
+      "miscoverage": 0.20333333333333334,
+      "coverage_bound": 0.024019339064911924,
+      "coverage_ratio": 8.465400849866347,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 68
+    },
+    {
+      "max_regret_ratio": 10.945446196298194,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.024016521066003774,
+      "coverage_ratio": 8.508032148859991,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 69
+    },
+    {
+      "max_regret_ratio": 10.909772043328113,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.02402154099426324,
+      "coverage_ratio": 8.478501304945665,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 70
+    },
+    {
+      "max_regret_ratio": 10.874112304433249,
+      "miscoverage": 0.203,
+      "coverage_bound": 0.024033416481504137,
+      "coverage_ratio": 8.446572719123253,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 71
+    },
+    {
+      "max_regret_ratio": 11.034618914886073,
+      "miscoverage": 0.206,
+      "coverage_bound": 0.024017147063727453,
+      "coverage_ratio": 8.577205254787197,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 72
+    },
+    {
+      "max_regret_ratio": 10.802778412568303,
+      "miscoverage": 0.20166666666666666,
+      "coverage_bound": 0.024018735271694205,
+      "coverage_ratio": 8.396223380850882,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 73
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.02402930442723375,
+      "coverage_ratio": 8.489634005751553,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 74
+    },
+    {
+      "max_regret_ratio": 10.963285023021129,
+      "miscoverage": 0.20466666666666666,
+      "coverage_bound": 0.024033056507742727,
+      "coverage_ratio": 8.516048160612831,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 75
+    },
+    {
+      "max_regret_ratio": 10.927621613972878,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.02401272775436559,
+      "coverage_ratio": 8.495494642957095,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 76
+    },
+    {
+      "max_regret_ratio": 10.891945777399485,
+      "miscoverage": 0.20333333333333334,
+      "coverage_bound": 0.024013714208324925,
+      "coverage_ratio": 8.467383744528908,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 77
+    },
+    {
+      "max_regret_ratio": 11.052452387852309,
+      "miscoverage": 0.20633333333333334,
+      "coverage_bound": 0.024017670727403573,
+      "coverage_ratio": 8.59089691399225,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 78
+    },
+    {
+      "max_regret_ratio": 11.034613561129376,
+      "miscoverage": 0.206,
+      "coverage_bound": 0.024014418688342372,
+      "coverage_ratio": 8.57817974582084,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 79
+    },
+    {
+      "max_regret_ratio": 10.945455086939115,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.024027775147626322,
+      "coverage_ratio": 8.504047173652664,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 80
+    },
+    {
+      "max_regret_ratio": 10.981118495987365,
+      "miscoverage": 0.205,
+      "coverage_bound": 0.0240350361503879,
+      "coverage_ratio": 8.529215380301872,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 81
+    },
+    {
+      "max_regret_ratio": 11.034618914886073,
+      "miscoverage": 0.206,
+      "coverage_bound": 0.024027079818929317,
+      "coverage_ratio": 8.573659452269622,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 82
+    },
+    {
+      "max_regret_ratio": 10.945446196298194,
+      "miscoverage": 0.20433333333333334,
+      "coverage_bound": 0.0240216307595588,
+      "coverage_ratio": 8.50622238675549,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 83
+    },
+    {
+      "max_regret_ratio": 10.927612723331958,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.0240118101998694,
+      "coverage_ratio": 8.495819278177933,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 84
+    },
+    {
+      "max_regret_ratio": 10.927618077088656,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024028196227638285,
+      "coverage_ratio": 8.490025554450494,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 85
+    },
+    {
+      "max_regret_ratio": 10.784950293358765,
+      "miscoverage": 0.20133333333333334,
+      "coverage_bound": 0.024021252346755017,
+      "coverage_ratio": 8.381466978782688,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 86
+    },
+    {
+      "max_regret_ratio": 10.96327966926443,
+      "miscoverage": 0.20466666666666666,
+      "coverage_bound": 0.024030417980634124,
+      "coverage_ratio": 8.5169832181698,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 87
+    },
+    {
+      "max_regret_ratio": 10.874112304433249,
+      "miscoverage": 0.203,
+      "coverage_bound": 0.024014889469038292,
+      "coverage_ratio": 8.453089082992536,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 88
+    },
+    {
+      "max_regret_ratio": 10.82062077617546,
+      "miscoverage": 0.202,
+      "coverage_bound": 0.024033115471632966,
+      "coverage_ratio": 8.405069256976978,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 89
+    },
+    {
+      "max_regret_ratio": 11.052447034095612,
+      "miscoverage": 0.20633333333333334,
+      "coverage_bound": 0.024021011324842953,
+      "coverage_ratio": 8.58970217960556,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 90
+    },
+    {
+      "max_regret_ratio": 11.034618914886073,
+      "miscoverage": 0.206,
+      "coverage_bound": 0.0240295513953164,
+      "coverage_ratio": 8.572777602504534,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 91
+    },
+    {
+      "max_regret_ratio": 10.856278831467012,
+      "miscoverage": 0.20266666666666666,
+      "coverage_bound": 0.02401858645862709,
+      "coverage_ratio": 8.43790982520006,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 92
+    },
+    {
+      "max_regret_ratio": 10.927618077088656,
+      "miscoverage": 0.204,
+      "coverage_bound": 0.024039237473188795,
+      "coverage_ratio": 8.486126077315191,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 93
+    },
+    {
+      "max_regret_ratio": 10.90978460412242,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.02401439288444152,
+      "coverage_ratio": 8.48102501057266,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 94
+    },
+    {
+      "max_regret_ratio": 11.016772881125531,
+      "miscoverage": 0.20566666666666666,
+      "coverage_bound": 0.02401776670470774,
+      "coverage_ratio": 8.563105354269004,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 95
+    },
+    {
+      "max_regret_ratio": 10.802778412568303,
+      "miscoverage": 0.20166666666666666,
+      "coverage_bound": 0.02402502470876606,
+      "coverage_ratio": 8.394025359444653,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 96
+    },
+    {
+      "max_regret_ratio": 10.85628418522371,
+      "miscoverage": 0.20266666666666666,
+      "coverage_bound": 0.024025498249167592,
+      "coverage_ratio": 8.435482359816968,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 97
+    },
+    {
+      "max_regret_ratio": 10.909779250365721,
+      "miscoverage": 0.20366666666666666,
+      "coverage_bound": 0.024022546897079576,
+      "coverage_ratio": 8.47814628229226,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 98
+    },
+    {
+      "max_regret_ratio": 10.891945777399485,
+      "miscoverage": 0.20333333333333334,
+      "coverage_bound": 0.024028163922335293,
+      "coverage_ratio": 8.462291750237544,
+      "all_regrets_pass": false,
+      "coverage_pass": false,
+      "alpha": 0.95,
+      "seed": 99
+    }
+  ]
+}
